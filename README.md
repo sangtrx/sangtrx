@@ -14,9 +14,11 @@
 
 ## What I build
 
-I lead AI engineering at **EPIC TECHNOLOGY** and remain hands-on with architecture, implementation, testing and production delivery. I lead five direct reports across AI engineering, backend and QA while building the AI and backend paths of systems used in lending, healthcare, video intelligence, factory inspection and education.
+I lead AI engineering at **EPIC TECHNOLOGY**, managing five direct reports across AI engineering, backend and QA while remaining hands-on with architecture, code, model and data pipelines, evaluation, and production delivery. I have built systems for lending, healthcare, video intelligence, factory inspection, education and technical presales.
 
-My work spans **LLM and agent systems, computer vision and edge AI, quantitative ML, speech, data platforms and distributed backends**. The hard problems are often outside the model: information available at decision time, source identity, clinical authority, state consistency, failure recovery and whether an evaluation result survives real operation.
+My work spans **AI agents, model engineering and inference, computer vision and real-time speech, quantitative ML, data engineering, backend systems and cloud/edge delivery**. The hard problems are often outside the model: information available at decision time, source identity, clinical authority, state consistency, failure recovery and whether an evaluation result survives real operation.
+
+In independent engineering work I coordinate coding agents across implementation and review. I define acceptance criteria, isolate conflicting changes, verify exact revisions and evaluate real model outputs. Engineering decisions and release accountability remain mine.
 
 Before EPIC, I designed and implemented the core LangGraph orchestration for an enterprise assistant at FPT Software. My research background includes multimodal video understanding, industrial vision and biomedical machine learning.
 
@@ -64,12 +66,19 @@ Built quantitative research and signal infrastructure around point-in-time evide
 
 ## Technical focus
 
-| Domain | Engineering depth |
+| Domain | Selected technologies and engineering responsibilities |
 |---|---|
-| **AI agents & backends** | Python, FastAPI, LangGraph/LangChain, RAG, PostgreSQL, Qdrant, Redis, Celery/RabbitMQ, tool and state contracts |
-| **Computer vision & edge** | PyTorch, TensorFlow, OpenCV, YOLO, ALPR, tracking, RTSP/HLS, FFmpeg, ONNX, TensorRT/CUDA, Jetson |
-| **Data, risk & quantitative ML** | Python/Rust, Spark/Iceberg, SageMaker, Arrow/Parquet, Polars/DuckDB, LightGBM/XGBoost, causal/time-aware evaluation |
-| **Product & operations** | TypeScript/React, Docker, Linux, cloud/on-prem delivery, observability, recovery, deployment and acceptance |
+| **AI agents & evaluation** | Python, FastAPI, LangGraph/LangChain, Azure OpenAI, Amazon Bedrock, Qdrant/Milvus, PostgreSQL, retrieval, tool/state contracts, output evaluation |
+| **Model engineering & inference** | PyTorch, TensorFlow, Transformers, fine-tuning/LoRA, quantization, local serving, ONNX Runtime, TensorRT/CUDA |
+| **Vision, speech & real-time systems** | OpenCV, YOLO, ALPR, tracking, Jetson, RTSP/HLS, FFmpeg, multilingual ASR/TTS, WebSockets |
+| **Data engineering & quantitative ML** | SQL, Python/Rust, Spark/Iceberg, AWS Glue/SageMaker, Arrow/Parquet, Polars/DuckDB, LightGBM/XGBoost, point-in-time evaluation |
+| **Backend & product engineering** | TypeScript, React/Next.js, Electron, Node.js, FastAPI, PostgreSQL, SQLite, Redis, Celery/RabbitMQ, API contracts |
+| **Platform & delivery** | Linux, Docker, AWS/Azure, Kubernetes/AKS, Terraform, Helm, GitHub Actions, observability and recovery |
+| **Agent-assisted engineering** | Claude Code, OpenAI Codex, Devin, Gemini Antigravity, MCP integration, task decomposition, independent review, revision-bound verification |
+
+Additional hands-on data-platform practice includes Kafka, Flink, dbt, Dagster, Delta Lake, Databricks, Snowflake, BigQuery and Azure Data Factory. The selected systems above establish project-specific production scope; broader hands-on practice is not a claim of employer deployment across every tool.
+
+[Full technical stack and engineering approach](https://sangtruong.me/about/)
 
 ## Research and education
 
