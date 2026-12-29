@@ -14,11 +14,11 @@
 
 ## What I build
 
-I lead AI engineering at **EPIC TECHNOLOGY**, managing five direct reports across AI engineering, backend and QA while remaining hands-on with architecture, code, model and data pipelines, evaluation, and production delivery. I have built systems for lending, healthcare, video intelligence, factory inspection, education and technical presales.
+I lead AI engineering at **EPIC TECHNOLOGY**, managing five direct reports across AI engineering, backend and QA while remaining hands-on with architecture, code, model and data pipelines, evaluation, and production delivery. I have built systems for lending, healthcare, video intelligence, factory inspection, education and AI sales enablement.
 
 My work spans **AI agents, model engineering and inference, computer vision and real-time speech, quantitative ML, data engineering, backend systems and cloud/edge delivery**. The hard problems are often outside the model: information available at decision time, source identity, clinical authority, state consistency, failure recovery and whether an evaluation result survives real operation.
 
-In independent engineering work I coordinate coding agents across implementation and review. I define acceptance criteria, isolate conflicting changes, verify exact revisions and evaluate real model outputs. Engineering decisions and release accountability remain mine.
+In an AI-assisted engineering workflow, I coordinate AI-assisted development tools across bounded implementation, debugging and review tasks. I define acceptance criteria, isolate conflicting changes, verify exact revisions and evaluate real model outputs. Engineering decisions and release accountability remain mine.
 
 Before EPIC, I designed and implemented the core LangGraph orchestration for an enterprise assistant at FPT Software. My research background includes multimodal video understanding, industrial vision and biomedical machine learning.
 
@@ -46,11 +46,11 @@ Architected and implemented most of the system's software: heterogeneous camera 
 
 Deployed YOLO-based incorrect/mismatched fastener inspection on one real manufacturing line. My work covered data preparation, camera/ROI calibration, inspection logic and recovery from false rejects after camera changes.
 
-**Internal AI Meeting Tool · EPIC TECHNOLOGY**
+**AI Sales Tool · EPIC TECHNOLOGY**
 
-Built an internal desktop assistant for international product sales and technical presales. It combines live meeting speech, selected project/reference retrieval and on-demand technical answers to support colleagues without deep product expertise, then prepares discovery notes, CRM-ready summaries and customer follow-up drafts.
+Built a real-time AI Sales Tool for international sales teams. It combines sales-document RAG, streaming customer speech, semantic context selection and response orchestration to elevate pitches, handle product and technical objections, identify relevant upsell opportunities and support closing deals. Structured deal notes and prospect follow-up drafts support the salesperson; no measured conversion or revenue uplift is claimed.
 
-[Sales and technical presales case study](https://sangtruong.me/work/internal-ai-meeting/)
+[AI sales enablement case study](https://sangtruong.me/work/internal-ai-meeting/)
 
 **Enterprise Conversational AI · FPT Software**
 
@@ -74,7 +74,7 @@ Built quantitative research and signal infrastructure around point-in-time evide
 | **Data engineering & quantitative ML** | SQL, Python/Rust, Spark/Iceberg, AWS Glue/SageMaker, Arrow/Parquet, Polars/DuckDB, LightGBM/XGBoost, point-in-time evaluation |
 | **Backend & product engineering** | TypeScript, React/Next.js, Electron, Node.js, FastAPI, PostgreSQL, SQLite, Redis, Celery/RabbitMQ, API contracts |
 | **Platform & delivery** | Linux, Docker, AWS/Azure, Kubernetes/AKS, Terraform, Helm, GitHub Actions, observability and recovery |
-| **Agent-assisted engineering** | Claude Code, OpenAI Codex, Devin, Gemini Antigravity, MCP integration, task decomposition, independent review, revision-bound verification |
+| **AI-assisted engineering** | AI-assisted development workflows, MCP integration, task decomposition, independent review, revision-bound verification, actual model-output evaluation |
 
 Additional hands-on data-platform practice includes Kafka, Flink, dbt, Dagster, Delta Lake, Databricks, Snowflake, BigQuery and Azure Data Factory. The selected systems above establish project-specific production scope; broader hands-on practice is not a claim of employer deployment across every tool.
 
