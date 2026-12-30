@@ -18,7 +18,7 @@ I lead AI engineering at **EPIC TECHNOLOGY**, managing five direct reports acros
 
 My work spans **AI agents, model engineering and inference, computer vision and real-time speech, quantitative ML, data engineering, backend systems and cloud/edge delivery**. The hard problems are often outside the model: information available at decision time, source identity, clinical authority, state consistency, failure recovery and whether an evaluation result survives real operation.
 
-In an AI-assisted engineering workflow, I coordinate AI-assisted development tools across bounded implementation, debugging and review tasks. I define acceptance criteria, isolate conflicting changes, verify exact revisions and evaluate real model outputs. Engineering decisions and release accountability remain mine.
+I also build AI-assisted engineering workflows around scoped implementation, source-linked review, reproducible tests and revision-bound acceptance. Engineering decisions, correctness and release accountability remain mine.
 
 Before EPIC, I designed and implemented the core LangGraph orchestration for an enterprise assistant at FPT Software. My research background includes multimodal video understanding, industrial vision and biomedical machine learning.
 
@@ -74,7 +74,7 @@ Built quantitative research and signal infrastructure around point-in-time evide
 | **Data engineering & quantitative ML** | SQL, Python/Rust, Spark/Iceberg, AWS Glue/SageMaker, Arrow/Parquet, Polars/DuckDB, LightGBM/XGBoost, point-in-time evaluation |
 | **Backend & product engineering** | TypeScript, React/Next.js, Electron, Node.js, FastAPI, PostgreSQL, SQLite, Redis, Celery/RabbitMQ, API contracts |
 | **Platform & delivery** | Linux, Docker, AWS/Azure, Kubernetes/AKS, Terraform, Helm, GitHub Actions, observability and recovery |
-| **AI-assisted engineering** | AI-assisted development workflows, MCP integration, task decomposition, independent review, revision-bound verification, actual model-output evaluation |
+| **Engineering quality & AI-assisted development** | MCP integration, task decomposition, independent review, reproducible testing, revision-bound verification and model-output evaluation |
 
 Additional hands-on data-platform practice includes Kafka, Flink, dbt, Dagster, Delta Lake, Databricks, Snowflake, BigQuery and Azure Data Factory. The selected systems above establish project-specific production scope; broader hands-on practice is not a claim of employer deployment across every tool.
 
