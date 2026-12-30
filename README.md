@@ -64,6 +64,19 @@ Built quantitative research and signal infrastructure around point-in-time evide
 
 [Curren case study](https://sangtruong.me/work/curren/) · [Public code](https://github.com/sangtrx/curren)
 
+
+## Public engineering repositories
+
+These repositories expose selected engineering work and reproducible interfaces; employer and client systems remain outside public source control.
+
+| Repository | Focus |
+| --- | --- |
+| [Curren](https://github.com/sangtrx/curren) | Python API, CLI and MCP interfaces for read-only market-signal distribution |
+| [MarketSpec](https://github.com/sangtrx/marketspec) | Typed event contracts, deterministic settlement and offline evidence replay |
+| [Polymarket AI](https://github.com/sangtrx/polymarket-ai) | Experimental Rust/TypeScript prediction-market systems and risk controls |
+| [SangKey (84Key fork)](https://github.com/sangtrx/84Key) | Native macOS Vietnamese input method with upstream attribution preserved |
+| [Portfolio source](https://github.com/sangtrx/sangtrx.github.io) | Astro static site and public engineering case studies |
+
 ## Technical focus
 
 | Domain | Selected technologies and engineering responsibilities |
